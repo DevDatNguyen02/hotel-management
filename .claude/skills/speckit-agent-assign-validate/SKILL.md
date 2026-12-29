@@ -1,0 +1,1 @@
+../../../.specify/extensions/agent-assign/.specify-dev/agent-commands/claude/speckit-agent-assign-validate/SKILL.md

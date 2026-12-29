@@ -15,11 +15,6 @@ export const appRoutes: Routes = [
     loadChildren: () => import('@abp/ng.identity').then(m => m.createRoutes()),
   },
   {
-    path: 'tenant-management',
-    loadChildren: () =>
-      import('@abp/ng.tenant-management').then(m => m.createRoutes()),
-  },
-  {
     path: 'setting-management',
     loadChildren: () =>
       import('@abp/ng.setting-management').then(m => m.createRoutes()),

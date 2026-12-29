@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HotelManagement.Application.Contracts/HotelManagement.Application.Contracts.csproj" />
+    <Project Path="src/HotelManagement.Application/HotelManagement.Application.csproj" />
+    <Project Path="src/HotelManagement.DbMigrator/HotelManagement.DbMigrator.csproj" />
+    <Project Path="src/HotelManagement.Domain.Shared/HotelManagement.Domain.Shared.csproj" />
+    <Project Path="src/HotelManagement.Domain/HotelManagement.Domain.csproj" />
+    <Project Path="src/HotelManagement.EntityFrameworkCore/HotelManagement.EntityFrameworkCore.csproj" />
+    <Project Path="src/HotelManagement.HttpApi.Client/HotelManagement.HttpApi.Client.csproj" />
+    <Project Path="src/HotelManagement.HttpApi.Host/HotelManagement.HttpApi.Host.csproj" />
+    <Project Path="src/HotelManagement.HttpApi/HotelManagement.HttpApi.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/HotelManagement.Application.Tests/HotelManagement.Application.Tests.csproj" />
+    <Project Path="test/HotelManagement.Domain.Tests/HotelManagement.Domain.Tests.csproj" />
+    <Project Path="test/HotelManagement.EntityFrameworkCore.Tests/HotelManagement.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/HotelManagement.HttpApi.Client.ConsoleTestApp/HotelManagement.HttpApi.Client.ConsoleTestApp.csproj" />
+    <Project Path="test/HotelManagement.TestBase/HotelManagement.TestBase.csproj" />
+  </Folder>
+</Solution>
